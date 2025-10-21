@@ -1,0 +1,58 @@
+% LaTeX Letter Template
+% Compile with: pdflatex letter-template.tex
+
+\documentclass[11pt]{letter}
+
+% Optional packages
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{geometry}
+\geometry{a4paper, margin=1in}
+
+% Sender information
+\name{Your Name}
+\address{Your Street Address \\
+         Your City, State ZIP \\
+         Your Country}
+
+% Optional: custom signature
+\signature{Your Name \\ Your Title}
+
+\begin{document}
+
+% Recipient information
+\begin{letter}{Recipient Name \\
+               Company/Organization \\
+               Street Address \\
+               City, State ZIP \\
+               Country}
+
+% Opening
+\opening{Dear Mr./Ms. Last Name,}
+
+% Letter body
+This is the first paragraph of your letter. Here you can introduce the purpose
+of your correspondence. Keep it clear and concise.
+
+This is the second paragraph where you can provide more details, explanations,
+or supporting information. You can have as many paragraphs as needed to convey
+your message effectively.
+
+In this final paragraph, you can summarize your main points and indicate any
+desired actions or next steps. Thank the recipient for their time and consideration.
+
+% Closing
+\closing{Sincerely,}
+
+% Optional: Enclosures
+% \encl{Document 1, Document 2}
+
+% Optional: Carbon copy
+% \cc{Person 1, Person 2}
+
+% Optional: Postscript
+% \ps{P.S. Additional note here.}
+
+\end{letter}
+
+\end{document}

@@ -1,0 +1,80 @@
+% Advanced LaTeX Letter Template using KOMA-Script
+% Compile with: pdflatex letter-template-advanced.tex
+
+\documentclass[
+  fontsize=11pt,
+  paper=a4,
+  fromalign=right,      % Options: left, center, right
+  fromphone=true,
+  fromemail=true,
+  version=last
+]{scrlttr2}
+
+% Packages
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{lmodern}
+
+% Sender information
+\setkomavar{fromname}{Your Name}
+\setkomavar{fromaddress}{Your Street Address\\Your City, State ZIP\\Your Country}
+\setkomavar{fromphone}{+1 (555) 123-4567}
+\setkomavar{fromemail}{your.email@example.com}
+\setkomavar{signature}{Your Name\\Your Title}
+
+% Optional: Add logo
+% \setkomavar{firsthead}{\includegraphics[width=3cm]{logo.png}}
+
+% Optional: Custom date
+% \setkomavar{date}{\today}
+
+% Optional: Subject styling
+\setkomavar{subject}{}
+
+\begin{document}
+
+\begin{letter}{%
+  Recipient Name\\
+  Company/Organization\\
+  Street Address\\
+  City, State ZIP\\
+  Country
+}
+
+% Optional: Subject line
+\setkomavar{subject}{Subject: Your Letter Topic}
+
+% Opening
+\opening{Dear Mr./Ms. Last Name,}
+
+% Letter body
+This is a more modern letter template using the KOMA-Script class, which provides
+better typography and more customization options.
+
+The scrlttr2 class allows for easy customization of:
+\begin{itemize}
+  \item Sender and recipient information layout
+  \item Headers and footers
+  \item Fold marks for windowed envelopes
+  \item Multiple page letters with consistent styling
+\end{itemize}
+
+You can easily modify the appearance by changing the class options at the top
+of the document or by using additional KOMA-Script commands.
+
+% Closing
+\closing{Sincerely,}
+
+% Optional: Enclosures
+% \encl{Document 1\\Document 2}
+
+% Optional: Carbon copy
+% \cc{Person 1\\Person 2}
+
+% Optional: Postscript
+% \ps{P.S. Additional note here.}
+
+\end{letter}
+
+\end{document}
